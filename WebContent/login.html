@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System - Admin Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-page">
+    <main class="login-card">
+        <div class="login-brand">
+            <div class="brand-icon">EMS</div>
+            <div>
+                <h1>Employee Management System</h1>
+                <p>Administrator Console Sign In</p>
+            </div>
+        </div>
+
+        <div id="loginAlert" class="alert-banner" role="alert"></div>
+
+        <form id="loginForm" novalidate>
+            <div class="form-group">
+                <label for="username">Username <span class="required-star">*</span></label>
+                <input type="text" id="username" name="username" class="form-control"
+                       placeholder="Enter admin username" autocomplete="username" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password <span class="required-star">*</span></label>
+                <div class="password-wrapper">
+                    <input type="password" id="password" name="password" class="form-control"
+                           placeholder="Enter password" autocomplete="current-password" required>
+                    <button type="button" id="togglePasswordBtn" class="password-toggle">Show</button>
+                </div>
+            </div>
+
+            <button type="submit" id="loginSubmitBtn" class="btn btn-primary btn-block">
+                Sign In to Dashboard
+            </button>
+        </form>
+
+        <div class="login-hint">
+            <strong>Default Admin Credentials:</strong> Username <code>admin</code> &bull; Password <code>Admin@123</code>
+        </div>
+    </main>
+
+    <div id="toastContainer" class="toast-container"></div>
+    <script src="js/login.js"></script>
+</body>
+</html>
